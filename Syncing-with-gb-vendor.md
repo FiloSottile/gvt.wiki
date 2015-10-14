@@ -13,5 +13,5 @@ Once you have a commit you want to import:
 
 ```
 (cd $GOPATH/src/github.com/constabulary/gb && git show $COMMIT -- vendor) | (cd gbvendor && patch -p2)
-(cd $GOPATH/src/github.com/constabulary/gb && git show $COMMIT -- cmd/gb-vendor) | patch -p2
+(cd $GOPATH/src/github.com/constabulary/gb && git show $COMMIT -- cmd/gb-vendor) | patch -p3
 ```
