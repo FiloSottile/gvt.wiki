@@ -7,7 +7,7 @@ git lg $LATEST..origin/master -- vendor cmd/gb-vendor
 git diff $LATEST origin/master -- vendor cmd/gb-vendor
 ```
 
-> The latest synced commit is 218104db
+> The latest synced commit is 9e201fb
 
 Once you have a commit you want to import:
 
